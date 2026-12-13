@@ -14,11 +14,11 @@ x install goose
 
 ## Code insight
 
-Total: **14,423** lines of code across **255** files in the top 5 languages.
+Total: **14,424** lines of code across **255** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 13,302 | 1,687 | 1,825 | 147 |
+| Go | 13,303 | 1,687 | 1,825 | 147 |
 | Sql | 896 | 358 | 152 | 103 |
 | Sh | 157 | 38 | 30 | 3 |
 | Makefile | 63 | 16 | 25 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.30.2` (2026-11-25)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 11,916 · **Forks**: 828 · **Open issues**: 408 · **Contributors**: 141
+- **Stars**: 11,929 · **Forks**: 831 · **Open issues**: 409 · **Contributors**: 142
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 399 · **Open PRs**: 57 · **Closed issues**: 310 · **Open issues**: 98 · **Commits**: 897
+- **Releases**: 72 · **Merged PRs**: 400 · **Open PRs**: 63 · **Closed issues**: 310 · **Open issues**: 99 · **Commits**: 898
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 6 | 5 | 2 | 4 | 11 |
-| last60d | 2026-10-13 | 3 | 12 | 19 | 5 | 7 | 22 |
-| 90d | 2026-09-13 | 4 | 16 | 26 | 7 | 10 | 30 |
-| last180d | 2026-06-15 | 7 | 28 | 31 | 12 | 13 | 52 |
-| 360d | 2025-12-17 | 9 | 48 | 40 | 13 | 20 | 74 |
-| last720d | 2024-12-22 | 14 | 86 | 53 | 31 | 38 | 130 |
+| 30d | 2026-11-13 | 1 | 7 | 11 | 2 | 5 | 12 |
+| last60d | 2026-10-14 | 3 | 13 | 24 | 5 | 8 | 23 |
+| 90d | 2026-09-14 | 4 | 17 | 32 | 7 | 11 | 31 |
+| last180d | 2026-06-16 | 7 | 29 | 37 | 12 | 14 | 53 |
+| 360d | 2025-12-18 | 9 | 49 | 46 | 13 | 20 | 75 |
+| last720d | 2024-12-23 | 14 | 87 | 59 | 31 | 39 | 131 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for goose lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:11:36Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:27:48Z._
