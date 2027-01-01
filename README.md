@@ -26,11 +26,11 @@ Total: **15,138** lines of code across **268** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.6 / 10**
+Overall score: **5.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 14/30 approved changesets -- score normalized to 4
+- **Code-Review** (2/10) — Found 6/30 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,916 · **Forks**: 767 · **Open issues**: 411 · **Contributors**: 143
+- **Stars**: 11,921 · **Forks**: 768 · **Open issues**: 411 · **Contributors**: 143
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 12 | 27 | 2 | 4 | 16 |
-| last60d | 2026-11-01 | 3 | 21 | 37 | 6 | 7 | 29 |
-| 90d | 2026-10-02 | 4 | 26 | 46 | 8 | 8 | 38 |
-| last180d | 2026-07-04 | 6 | 36 | 53 | 12 | 13 | 57 |
-| 360d | 2026-01-05 | 9 | 60 | 60 | 15 | 19 | 85 |
-| last720d | 2025-01-10 | 13 | 96 | 75 | 31 | 39 | 137 |
+| 30d | 2026-12-02 | 0 | 12 | 27 | 2 | 4 | 16 |
+| last60d | 2026-11-02 | 3 | 21 | 37 | 6 | 7 | 29 |
+| 90d | 2026-10-03 | 4 | 26 | 45 | 8 | 8 | 38 |
+| last180d | 2026-07-05 | 6 | 36 | 53 | 12 | 13 | 57 |
+| 360d | 2026-01-06 | 9 | 60 | 60 | 15 | 19 | 85 |
+| last720d | 2025-01-11 | 13 | 96 | 75 | 31 | 39 | 137 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for goose lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:51:21Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:15:49Z._

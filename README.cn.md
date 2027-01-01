@@ -26,11 +26,11 @@ x install goose
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.6 / 10**
+总评分: **5.3 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 14/30 approved changesets -- score normalized to 4
+- **Code-Review** (2/10) — Found 6/30 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,7 +48,7 @@ x install goose
 
 ## 流行度
 
-- **Star**: 11,916 · **Fork**: 767 · **开放 issue**: 411 · **贡献者**: 143
+- **Star**: 11,921 · **Fork**: 768 · **开放 issue**: 411 · **贡献者**: 143
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install goose
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 12 | 27 | 2 | 4 | 16 |
-| last60d | 2026-11-01 | 3 | 21 | 37 | 6 | 7 | 29 |
-| 90d | 2026-10-02 | 4 | 26 | 46 | 8 | 8 | 38 |
-| last180d | 2026-07-04 | 6 | 36 | 53 | 12 | 13 | 57 |
-| 360d | 2026-01-05 | 9 | 60 | 60 | 15 | 19 | 85 |
-| last720d | 2025-01-10 | 13 | 96 | 75 | 31 | 39 | 137 |
+| 30d | 2026-12-02 | 0 | 12 | 27 | 2 | 4 | 16 |
+| last60d | 2026-11-02 | 3 | 21 | 37 | 6 | 7 | 29 |
+| 90d | 2026-10-03 | 4 | 26 | 45 | 8 | 8 | 38 |
+| last180d | 2026-07-05 | 6 | 36 | 53 | 12 | 13 | 57 |
+| 360d | 2026-01-06 | 9 | 60 | 60 | 15 | 19 | 85 |
+| last720d | 2025-01-11 | 13 | 96 | 75 | 31 | 39 | 137 |
 
 ## Release 资产
 
@@ -86,4 +86,4 @@ goose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:51:22Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:15:50Z._
