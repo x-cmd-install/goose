@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,921 · **Forks**: 768 · **Open issues**: 411 · **Contributors**: 143
+- **Stars**: 11,923 · **Forks**: 769 · **Open issues**: 411 · **Contributors**: 143
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 412 · **Open PRs**: 79 · **Closed issues**: 314 · **Open issues**: 97 · **Commits**: 908
+- **Releases**: 72 · **Merged PRs**: 412 · **Open PRs**: 80 · **Closed issues**: 314 · **Open issues**: 97 · **Commits**: 908
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 12 | 27 | 2 | 4 | 16 |
-| last60d | 2026-11-02 | 3 | 21 | 37 | 6 | 7 | 29 |
-| 90d | 2026-10-03 | 4 | 26 | 45 | 8 | 8 | 38 |
-| last180d | 2026-07-05 | 6 | 36 | 53 | 12 | 13 | 57 |
-| 360d | 2026-01-06 | 9 | 60 | 60 | 15 | 19 | 85 |
-| last720d | 2025-01-11 | 13 | 96 | 75 | 31 | 39 | 137 |
+| 30d | 2026-12-03 | 0 | 12 | 28 | 2 | 4 | 16 |
+| last60d | 2026-11-03 | 3 | 21 | 38 | 6 | 7 | 29 |
+| 90d | 2026-10-04 | 4 | 26 | 46 | 8 | 8 | 38 |
+| last180d | 2026-07-06 | 6 | 36 | 54 | 12 | 13 | 57 |
+| 360d | 2026-01-07 | 9 | 60 | 61 | 15 | 19 | 85 |
+| last720d | 2025-01-12 | 13 | 96 | 76 | 31 | 39 | 137 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for goose lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:15:49Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:47:13Z._
